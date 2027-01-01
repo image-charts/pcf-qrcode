@@ -4,7 +4,7 @@
  * Generates signed Image-Charts QR Codes for Microsoft Power Apps.
  * Supports Enterprise mode (HMAC signing) and Private Cloud mode.
  *
- * @version 1.0.0
+ * @version 1.0.2
  * @see https://documentation.image-charts.com/qr-codes/
  */
 

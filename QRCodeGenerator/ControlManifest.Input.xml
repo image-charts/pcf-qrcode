@@ -2,7 +2,7 @@
 <manifest>
   <control namespace="ImageCharts"
            constructor="QRCodeGenerator"
-           version="1.0.0"
+           version="1.0.2"
            display-name-key="QRCodeGenerator"
            description-key="Generates signed Image-Charts QR Codes for Power Apps"
            control-type="standard">
